@@ -14,7 +14,7 @@
     <link rel="shortcut icon" href="_static/nLogo32.ico"/>
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=8475cd28"></script>
+      <script src="_static/documentation_options.js?v=e0ba1d6c"></script>
       <script src="_static/doctools.js?v=fd6eb6e6"></script>
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="_static/translations.js?v=9bf55d28"></script>
@@ -22,7 +22,7 @@
     <link rel="author" title="Über dieses Dokument" href="about.html" />
     <link rel="index" title="Stichwortverzeichnis" href="genindex.html" />
     <link rel="search" title="Suche" href="search.html" />
-    <link rel="next" title="Extras-Menü" href="tools_menu.html" />
+    <link rel="next" title="Der „Export“-Optionsdialog" href="export_options.html" />
     <link rel="prev" title="Importieren-Menü" href="import_menu.html" /> 
 </head>
 
@@ -74,6 +74,7 @@
 <li class="toctree-l2"><a class="reference internal" href="project_notes_menu.html">Projektnotizen-Menü</a></li>
 <li class="toctree-l2"><a class="reference internal" href="import_menu.html">Importieren-Menü</a></li>
 <li class="toctree-l2 current"><a class="current reference internal" href="#">Exportieren-Menü</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="export_options.html">Der „Export“-Optionsdialog</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#manuskript-zum-bearbeiten">Manuskript zum Bearbeiten</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#manuskript-fur-fremde-textverarbeitung">Manuskript für fremde Textverarbeitung</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#manuskript-einschlieszlich-unbenutztem-text">Manuskript einschließlich unbenutztem Text</a></li>
@@ -82,13 +83,7 @@
 <li class="toctree-l3"><a class="reference internal" href="#kurzzusammenfassung-nur-export">Kurzzusammenfassung (nur Export)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#querverweise-nur-export">Querverweise (nur Export)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#xml-datendateien">XML-Datendateien</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#optionen">Optionen</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="#vor-dem-offnen-exportierter-dokumente-nachfragen">Vor dem Öffnen exportierter Dokumente nachfragen</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#nach-dem-dokumentenexport-zum-editieren-das-projekt-sperren">Nach dem Dokumentenexport zum Editieren das Projekt sperren</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#dokumentenvorlage-auswahlen">Dokumentenvorlage auswählen</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#standardvorlagen-wiederherstellen">Standardvorlagen wiederherstellen</a></li>
-</ul>
-</li>
+<li class="toctree-l3"><a class="reference internal" href="#optionen">Optionen</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="tools_menu.html">Extras-Menü</a></li>
@@ -129,6 +124,8 @@
              
   <section id="exportieren-menu">
 <h1>Exportieren-Menü<a class="headerlink" href="#exportieren-menu" title="Link to this heading"></a></h1>
+<div class="toctree-wrapper compound">
+</div>
 <p><strong>Dateiexport</strong></p>
 <section id="manuskript-zum-bearbeiten">
 <h2>Manuskript zum Bearbeiten<a class="headerlink" href="#manuskript-zum-bearbeiten" title="Link to this heading"></a></h2>
@@ -348,41 +345,7 @@ oder <strong>Plot</strong>-Menü <strong>Importieren</strong> auf.</p>
 <h2>Optionen<a class="headerlink" href="#optionen" title="Link to this heading"></a></h2>
 <p><strong>Projektunabhängige Programmeinstellungen</strong></p>
 <p>Mit <strong>Exportieren &gt;  Optionen</strong>
-können Sie einen Dialog für Einstellungen zum Dokumentenexport öffnen.</p>
-<section id="vor-dem-offnen-exportierter-dokumente-nachfragen">
-<h3>Vor dem Öffnen exportierter Dokumente nachfragen<a class="headerlink" href="#vor-dem-offnen-exportierter-dokumente-nachfragen" title="Link to this heading"></a></h3>
-<p>Dieses Auswahlfeld steuert das Verhalten beim Dokumentenexport.</p>
-<ul class="simple">
-<li><p>Wenn angekreuzt, werden Sie gefragt, ob <em>novelibre</em> neu erzeugte
-Dokumente in <em>Writer</em> oder <em>Calc</em> öffnen soll.</p></li>
-<li><p>Wenn nicht angekreuzt, wird <em>novelibre</em> neu erzeugte
-Dokumente in <em>Writer</em> oder <em>Calc</em> ohne Rückfrage öffnen.</p></li>
-</ul>
-</section>
-<section id="nach-dem-dokumentenexport-zum-editieren-das-projekt-sperren">
-<h3>Nach dem Dokumentenexport zum Editieren das Projekt sperren<a class="headerlink" href="#nach-dem-dokumentenexport-zum-editieren-das-projekt-sperren" title="Link to this heading"></a></h3>
-<p>Dieses Auswahlfeld steuert das Verhalten beim Öffnen von Dokumenten zur Bearbeitung.</p>
-<ul class="simple">
-<li><p>Wenn angekreuzt, wird <em>novelibre</em> das <a class="reference external" href="basic_concepts.html#projekt-sperre">Projekt automatisch sperren</a>, wenn es <em>Writer</em> oder <em>Calc</em> aufruft.</p></li>
-<li><p>Wenn nicht angekreuzt, wird <em>novelibre</em> das Projekt nicht sperren,
-wenn es <em>Writer</em> oder <em>Calc</em> aufruft.</p></li>
-</ul>
-</section>
-<section id="dokumentenvorlage-auswahlen">
-<h3>Dokumentenvorlage auswählen<a class="headerlink" href="#dokumentenvorlage-auswahlen" title="Link to this heading"></a></h3>
-<p>Sie können <em>novelibre</em> Ihre eigenen Formatvorlagen anwenden lassen, damit die
-exportierten Textdokumente Ihrem Geschmack und Ihren Gewohnheiten besser entsprechen.</p>
-<p>Wenn Sie auf diese Schaltfläche klicken, wird ein Dateiauswahldialog geöffnet.
-Sie können entweder eine <em>.ott</em> Dokumentvorlage oder ein <em>.odt</em> Dokument auswählen.
-<em>novelibre</em> übernimmt die Formatvorlagen des ausgewählten Dokuments
-und verwendet sie für den Export der ODT-Dokumente.</p>
-</section>
-<section id="standardvorlagen-wiederherstellen">
-<h3>Standardvorlagen wiederherstellen<a class="headerlink" href="#standardvorlagen-wiederherstellen" title="Link to this heading"></a></h3>
-<p>Wenn Sie auf diese Schaltfläche klicken, wird <em>novelibre</em> die mit
-<strong>Dokumentenvorlage auswählen</strong> geladenen Formatvorlagen verwerfen
-und zu seinen eingebauten Standardvorlagen zurückkehren.</p>
-</section>
+können Sie einen <a class="reference external" href="export_options.html">Dialog für Einstellungen zum Dokumentenexport</a> öffnen.</p>
 </section>
 </section>
 
@@ -391,7 +354,7 @@ und zu seinen eingebauten Standardvorlagen zurückkehren.</p>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="import_menu.html" class="btn btn-neutral float-left" title="Importieren-Menü" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Zurück</a>
-        <a href="tools_menu.html" class="btn btn-neutral float-right" title="Extras-Menü" accesskey="n" rel="next">Weiter <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="export_options.html" class="btn btn-neutral float-right" title="Der „Export“-Optionsdialog" accesskey="n" rel="next">Weiter <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

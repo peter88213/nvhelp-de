@@ -14,7 +14,7 @@
     <link rel="shortcut icon" href="_static/nLogo32.ico"/>
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=8475cd28"></script>
+      <script src="_static/documentation_options.js?v=e0ba1d6c"></script>
       <script src="_static/doctools.js?v=fd6eb6e6"></script>
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script src="_static/translations.js?v=9bf55d28"></script>
@@ -22,8 +22,8 @@
     <link rel="author" title="Über dieses Dokument" href="about.html" />
     <link rel="index" title="Stichwortverzeichnis" href="genindex.html" />
     <link rel="search" title="Suche" href="search.html" />
-    <link rel="next" title="Hilfe-Menü" href="help_menu.html" />
-    <link rel="prev" title="Exportieren-Menü" href="export_menu.html" /> 
+    <link rel="next" title="Sicherungseinstellungs-Dialog" href="backup_options.html" />
+    <link rel="prev" title="Der „Export“-Optionsdialog" href="export_options.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -75,12 +75,9 @@
 <li class="toctree-l2"><a class="reference internal" href="import_menu.html">Importieren-Menü</a></li>
 <li class="toctree-l2"><a class="reference internal" href="export_menu.html">Exportieren-Menü</a></li>
 <li class="toctree-l2 current"><a class="current reference internal" href="#">Extras-Menü</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#sicherungseinstellungen">Sicherungseinstellungen</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="#sicherungsverzeichnis-andern">Sicherungsverzeichnis ändern</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#sicherungsverzeichnis-offnen">Sicherungsverzeichnis öffnen</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#sicherungskopien-erzeugen">Sicherungskopien erzeugen</a></li>
-</ul>
-</li>
+<li class="toctree-l3"><a class="reference internal" href="backup_options.html">Sicherungseinstellungs-Dialog</a></li>
+<li class="toctree-l3"><a class="reference internal" href="plugin_manager.html">Die Plugin-Verwaltung</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#sicherungseinstellungen">Sicherungseinstellungen</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#installationsordner-offnen">Installationsordner öffnen</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#plugin-manager">Plugin-Manager</a></li>
 <li class="toctree-l3"><a class="reference internal" href="#notizen-anzeigen">Notizen anzeigen</a></li>
@@ -123,6 +120,8 @@
              
   <section id="extras-menu">
 <h1>Extras-Menü<a class="headerlink" href="#extras-menu" title="Link to this heading"></a></h1>
+<div class="toctree-wrapper compound">
+</div>
 <p><strong>Vermischte Funktionen</strong></p>
 <div class="admonition note">
 <p class="admonition-title">Bemerkung</p>
@@ -133,36 +132,7 @@
 <h2>Sicherungseinstellungen<a class="headerlink" href="#sicherungseinstellungen" title="Link to this heading"></a></h2>
 <p><strong>Projektunabhängige Programmeinstellungen</strong></p>
 <p>Mit <strong>Extras &gt; Sicherungseinstellungen</strong>
-können Sie einen Dialog mit Einstellungen für die Datensicherung öffnen.</p>
-<img alt="novelibre Screenshot" src="_images/tools_menu02.png" />
-<p>Oben im Fenster wird der Pfad zum Sicherungsverzeichnis angezeigt,
-falls eines eingestellt ist.</p>
-<section id="sicherungsverzeichnis-andern">
-<h3>Sicherungsverzeichnis ändern<a class="headerlink" href="#sicherungsverzeichnis-andern" title="Link to this heading"></a></h3>
-<p>Damit öffnen Sie einen Verzeichnisauswahldialog, mit dem Sie
-das Sicherungsverzeichnis auswählen können.</p>
-<div class="admonition tip">
-<p class="admonition-title">Tipp</p>
-<p>Um einem Festplattenausfall vorzubeugen, können Sie auch ein
-externes Laufwerk oder einen USB-Stick angeben.</p>
-</div>
-</section>
-<section id="sicherungsverzeichnis-offnen">
-<h3>Sicherungsverzeichnis öffnen<a class="headerlink" href="#sicherungsverzeichnis-offnen" title="Link to this heading"></a></h3>
-<p>Damit öffnen Sie das Sicherungsverzeichnis mit dem Dateimanager.
-Das dient dem schnellen Zugriff, falls Sie eine Projektdatei
-wiederherstellen wollen.</p>
-</section>
-<section id="sicherungskopien-erzeugen">
-<h3>Sicherungskopien erzeugen<a class="headerlink" href="#sicherungskopien-erzeugen" title="Link to this heading"></a></h3>
-<p>Wenn dieses Feld angekreuzt ist, erzeugt <em>novelibre</em> bei jedem Abspeichern
-eine komprimierte Kopie der Projektdatei im eingestellten Sicherungsverzeichnis.</p>
-<div class="admonition hint">
-<p class="admonition-title">Hinweis</p>
-<p>Damit können sie die Datensicherung zeitweilig abschalten,
-wobei das Sicherungsverzeichnis eingestellt bleibt.</p>
-</div>
-</section>
+können Sie einen <a class="reference external" href="backup_options.html">Dialog mit Einstellungen für die Datensicherung</a> öffnen.</p>
 </section>
 <hr class="docutils" />
 <section id="installationsordner-offnen">
@@ -178,57 +148,7 @@ oder eigene Plugins installieren wollen.</p>
 <h2>Plugin-Manager<a class="headerlink" href="#plugin-manager" title="Link to this heading"></a></h2>
 <p><strong>Die installierten Plugins anzeigen und verwalten</strong></p>
 <p>Mit <strong>Extras &gt; Plugin-Manager</strong>
-können Sie den <em>Installierte Plugins</em>-Dialog öffnen.</p>
-<img alt="novelibre Screenshot" src="_images/tools_menu01.png" />
-<ul class="simple">
-<li><p>Erfolgreich installierte Plugins werden standardmäßig schwarz auf weiß dargestellt.</p></li>
-<li><p>Veraltete Plugins werden ausgegraut.</p></li>
-<li><p>Plugins, die nicht funktionieren, werden zusammen mit einer Fehlermeldung in roter
-Schrift dargestellt.</p></li>
-</ul>
-<dl class="simple">
-<dt>So aktualisieren Sie ein Plugin</dt><dd><ol class="arabic simple">
-<li><p>Wählen Sie das Plugin aus, das Sie aktualisieren wollen.
-Falls die <strong>Homepage</strong>-Schaltfläche aktiviert ist,
-können Sie darauf klicken, und Ihr System-Webbrowser öffnet die Homepage.
-Andernfalls müssen Sie die Quelle des Plugins selbst kennen.</p></li>
-<li><p>Gehen Sie zur Plugin-Homepage und laden Sie die neueste Version herunter.
-Installieren Sie das Plugin gemäß Anleitung.</p></li>
-</ol>
-</dd>
-<dt>So deinstallieren Sie ein Plugin</dt><dd><p>Wählen Sie das Plugin aus und klicken Sie auf die <strong>Deinstallieren</strong>-Schaltfläche.</p>
-</dd>
-</dl>
-<div class="admonition-uber-die-kompatibilitat-von-versionen admonition">
-<p class="admonition-title">Über die Kompatibilität von Versionen</p>
-<p>Auf dem Fensterrahmen sehen Sie die Version von <em>novelibre</em>,
-die aus drei Zahlen besteht, die durch Punkte getrennt sind.</p>
-<p><code class="docutils literal notranslate"><span class="pre">&lt;Hauptversionsnummer&gt;.&lt;Nebenversionsnummer&gt;.&lt;Patchlevel&gt;</span></code></p>
-<p>In der Spalte <strong>novelibre API</strong> sehen Sie die Kompatibilitätsinformation
-des Plugins, die aus zwei zurch einen Punkt getrennte Zahlen besteht.</p>
-<p><code class="docutils literal notranslate"><span class="pre">&lt;Hauptversionsnummer&gt;.&lt;Nebenversionsnummer&gt;</span></code></p>
-<dl class="simple">
-<dt>Die Regel für die Kompatibilität</dt><dd><ul class="simple">
-<li><p>Die <em>novelibre API</em>-Hauptversionsnummer des Plugins muss mit der
-Hauptversionsnummer von <em>novelibre</em> übereinstimmen.</p></li>
-<li><p>Die <em>novelibre API</em> Nebenversionsnummer des Plugins muss kleiner
-oder gleich wie die Nebenversionsnummer von <em>novelibre</em> sein.</p></li>
-</ul>
-</dd>
-<dt>Inkompatibilität beheben</dt><dd><ul class="simple">
-<li><p>Wenn die <em>novelibre API</em>-Hauptversionsnummer des Plugins größer
-als die Hauptversionsnummer von <em>novelibre</em> ist,
-muss <em>novelibre</em> aktualisiert werden.</p></li>
-<li><p>Wenn die <em>novelibre API</em>-Hauptversionsnummer des Plugins kleiner
-als die Hauptversionsnummer von <em>novelibre</em> ist,
-muss das Plugin aktualisiert werden.</p></li>
-<li><p>Wenn die <em>novelibre API</em> Nebenversionsnummer des Plugins größer
-als die Nebenversionsnummer von <em>novelibre</em> ist,
-muss <em>novelibre</em> aktualisiert werden.</p></li>
-</ul>
-</dd>
-</dl>
-</div>
+können Sie den <a class="reference external" href="plugin_manager.html">Dialog zur Verwaltung der installierten Plugins</a> öffnen.</p>
 </section>
 <hr class="docutils" />
 <section id="notizen-anzeigen">
@@ -252,8 +172,8 @@ sichern oder ausdrucken.</p>
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="export_menu.html" class="btn btn-neutral float-left" title="Exportieren-Menü" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Zurück</a>
-        <a href="help_menu.html" class="btn btn-neutral float-right" title="Hilfe-Menü" accesskey="n" rel="next">Weiter <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="export_options.html" class="btn btn-neutral float-left" title="Der „Export“-Optionsdialog" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Zurück</a>
+        <a href="backup_options.html" class="btn btn-neutral float-right" title="Sicherungseinstellungs-Dialog" accesskey="n" rel="next">Weiter <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
